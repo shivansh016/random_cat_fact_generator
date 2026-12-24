@@ -1,0 +1,53 @@
+body{
+    background-image: url(cat-bg.jpg);
+    background-size:cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    min-height:100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#card{
+    width: 400px;
+    height:300px;
+    padding:20px;
+    border-radius: 12px;
+    margin-bottom:100px;
+    display: flex;
+    background: none;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+   position: fixed;
+    bottom: 20px;               
+    left: 50%;
+  background: none;
+   text-decoration-color: rgb(251, 143, 3);
+   text-decoration: underline;
+   color: rgb(246, 148, 2);
+
+   border: 2px solid rgb(11, 65, 11);
+   font-size: larger;
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   font-weight: 900;
+}
+
+p{
+    background-color: none;
+    overflow-y: auto; 
+    /* to add a scroll bar if para gets too long... */
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1{
+    font-weight:800 ;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
